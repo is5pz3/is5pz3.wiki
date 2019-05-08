@@ -9,6 +9,7 @@ System monitorowania rozporoszonych zasobów komputerowych (np. obciązenia CPU,
 
 ## Architektura System
 Finalna architektura systemu ma poniższy wygląd
+![Architektura Systemu](https://github.com/is5pz3/is5pz3/blob/documentation/doc_img/system_architecture.png)
 
 
 
