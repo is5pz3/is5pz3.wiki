@@ -9,7 +9,8 @@ Komponent został wykonany w języku Java przy użyciu stosu technologicznego Ja
 Docelowo komponent dostępny jest na platformie Heroku pod adresem https://monitor-manager-prod.herokuapp.com/.
 
 # API
-Komponent udostępnia następujące endpointy
+Komponent udostępnia następujące endpointy:
+* [POST /hosts](https://github.com/is5pz3/is5pz3/wiki/Monitor#post-hosts)
 
 ## POST /hosts
 Używany przez Sensor do rejestrowania swojej obecności, oraz rodzajów pomiarów
