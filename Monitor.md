@@ -28,20 +28,28 @@ Używany przez Sensor do rejestrowania swojej obecności, oraz rodzajów pomiar�
 * unit - **OBOWIĄZKOWY** parametr, jednostka w której podawane są pomiary, np. "%"
 
 ### Przykładowy request
-`POST /hosts HTTP/1.1`
+```
+POST /hosts HTTP/1.1
+Host: monitor-prodd.herokuapp.com
+Content-Type: application/json
 
-`Host: monitor-prodd.herokuapp.com`
+{
+  "sensor_id": "sensor_00021",
+  "host_name": "prometeusz",
+  "platform": "Windows_10",
+  "metric": "RamUsage",
+  "unit": "%"
+}
+```
 
-`Content-Type: application/json`
-
-`{`
-  `"sensor_id": "sensor_00021",`
-
-  `"host_name": "prometeusz",`
-
-  `"platform": "Windows_10",`
-
-  `"metric": "RamUsage",`
-
-  `"unit": "%"`
-`}`
+### Przykładowy response
+```
+{
+    "id": "2c919cf26a98181b016a98ad25dd0001",
+    "platform": "Windows_10",
+    "metric": "RamUsage",
+    "unit": "%",
+    "sensor_id": "sensor_00021",
+    "host_name": "prometeusz"
+}
+```
