@@ -12,6 +12,14 @@ Finalna architektura systemu ma poniższy wygląd
 
 ![Architektura Systemu](https://github.com/is5pz3/is5pz3/blob/documentation/doc_img/system_architecture.png)
 
+## Uproszczone Działanie
+Idąc od dołu _Rysunku 1_ obrazującego architekturę aplikacji występuje komponent Sensor.
+Komponent ten odpowiedzialny jest za zbieranie z danego hosta informacji pomiarowych dotyczących zużycia procesora lub zużycia pamięci ram. Cyklicznie zbiera te informacje oraz wysyła je do komponentu Monitor.
+
+Monitor jest odpowiedzialny za odebranie pomiarów od danych sensorów, ich gromadzenie oraz udostępnianie do komponentu Klienta webowego.
+
+Klient webowy prezentuje interfejs w którym użytkownik końcowy może wyświetlać informacje uzyskane z sensorów.
+
 # Zespół
 Zespół biorący udział w projekcie:
 
