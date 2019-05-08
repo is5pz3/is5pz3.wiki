@@ -29,7 +29,11 @@ Weronika Węglińska - Developer
 # Komponenty
 Strony poszczególnych komponentów wraz z ich opisem oraz dokumentacją:
 
-**Klient webowy** --> 
+**Klient webowy** :arrow_right: [Monitor Manager](https://github.com/is5pz3/is5pz3/wiki/Monitor-Manager)
+
+**Monitor** :arrow_right: [Monitor](https://github.com/is5pz3/is5pz3/wiki/Monitor)
+
+**Sensor** :arrow_right: [Sensor](https://github.com/is5pz3/is5pz3/wiki/Sensor)
 
 
 
