@@ -11,6 +11,7 @@ Docelowo komponent dostępny jest na platformie Heroku pod adresem https://monit
 # API
 Komponent udostępnia następujące endpointy:
 * [POST /hosts](https://github.com/is5pz3/is5pz3/wiki/Monitor#post-hosts)
+* 
 
 ## POST /hosts
 Używany przez Sensor do rejestrowania swojej obecności, oraz rodzajów pomiarów
@@ -53,4 +54,145 @@ Content-Type: application/json
     "sensor_id": "sensor_00021",
     "host_name": "prometeusz"
 }
+```
+
+## POST /hosts/{sensor_id}
+Używany przez sensor do publikowania pomiarów.
+
+### URL
+`https://monitor-manager-prod.herokuapp.com/hosts/asdf`
+
+### Informacje
+* Format odpowiedzi : JSON
+
+### Parametry
+* timestamp - **OBOWIĄZKOWY** parametr, znacznik czasowy pomiaru, np. "1556888808"
+* value - **OBOWIĄZKOWY** parametr, wartość pomiaru, np. "10.0"
+
+### Przykładowy request
+```
+POST /hosts/sensor_00021 HTTP/1.1
+Host: monitor-prodd.herokuapp.com
+Content-Type: application/json
+
+{
+    "timestamp": 1556888808,
+    "value": 10.00
+}
+```
+
+### Przykładowy response
+```
+{
+    "timestamp": 1556888808,
+    "value": 10.00
+}
+```
+
+## GET /hosts?hostName={host_name_substring}
+Używany przez klienta webowego do pobrania hostów które w nazwie mają podany _host_name_substring_
+
+### URL
+`https://monitor-prodd.herokuapp.com/hosts?hostName=p`
+
+### Informacje
+* Format odpowiedzi : JSON
+
+### Parametry
+* hostName - **OBOWIĄZKOWY** parametr, substring nazwy hosta, np. "par"
+
+### Przykładowy request
+```
+GET /hosts?hostName=p HTTP/1.1
+Host: monitor-prodd.herokuapp.com
+Content-Type: application/json
+```
+
+### Przykładowy response
+```
+[
+    {
+        "id": "2c919cf26a98181b016a984a8c8f0000",
+        "platform": "Windows_10",
+        "metric": "CpuUsage",
+        "unit": "%",
+        "sensor_id": "sensor_0001",
+        "host_name": "prometeusz"
+    },
+    {
+        "id": "2c919cf26a98181b016a98ad25dd0001",
+        "platform": "Windows_10",
+        "metric": "RamUsage",
+        "unit": "%",
+        "sensor_id": "sensor_00021",
+        "host_name": "prometeusz"
+    }
+]
+```
+
+## GET /measurements
+Używany przez klienta webowego do pobrania listy wszystkich strumieni pomiarowych (wszystkie sensory oraz metadane o tym co mierzą)
+
+### URL
+`https://monitor-prodd.herokuapp.com/measurements`
+
+### Informacje
+* Format odpowiedzi : JSON
+
+### Przykładowy request
+```
+GET /measurements HTTP/1.1
+Host: monitor-prodd.herokuapp.com
+Content-Type: application/json
+```
+
+### Przykładowy response
+```
+[
+    {
+        "id": "2c919cf26a98181b016a984a8c8f0000",
+        "platform": "Windows_10",
+        "metric": "CpuUsage",
+        "unit": "%",
+        "sensor_id": "sensor_0001",
+        "host_name": "prometeusz"
+    },
+    {
+        "id": "2c919cf26a98181b016a98ad25dd0001",
+        "platform": "Windows_10",
+        "metric": "RamUsage",
+        "unit": "%",
+        "sensor_id": "sensor_00021",
+        "host_name": "prometeusz"
+    }
+]
+```
+
+## GET /measurements/{sensor_id}
+Używany przez klienta webowego do pobrania listy pomiarów dla danego sensora (strumienia pomiarowego)
+
+### URL
+`https://monitor-prodd.herokuapp.com/measurements/sensor_00021`
+
+### Informacje
+* Format odpowiedzi : JSON
+
+### Parametry
+* sensor_id - **OBOWIĄZKOWY** parametr, id sensora dla którego zwracamy pomiary, np. "sensor_00021"
+
+### Przykładowy request
+```
+GET /measurements/sensor_00021 HTTP/1.1
+Host: monitor-prodd.herokuapp.com
+Content-Type: application/json
+```
+
+### Przykładowy response
+```
+[
+    {
+        "timestamp": 1556888808,
+        "value": 10
+    }
+]
 ```
