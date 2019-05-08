@@ -1,1 +1,15 @@
-Welcome to the is5pz3 wiki!
+# Wprowadzenie
+Witamy na stronie głównej wiki projektu is5pz3.
+
+Zawarta będzie tutaj dokumentacja oraz opis projektu z programowania zespołowego.
+
+# Opis Projektu
+## Temat projektu
+System monitorowania rozporoszonych zasobów komputerowych (np. obciązenia CPU, zużycia pamięci)
+
+## Architektura System
+Finalna architektura systemu ma poniższy wygląd
+
+
+
+
