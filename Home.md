@@ -24,14 +24,23 @@ Klient webowy prezentuje interfejs w którym użytkownik końcowy może wyświet
 Zespół biorący udział w projekcie:
 
 Szymon Słonina - Team Leader
+
 Maciej Marzęta - Tech Leader
+
 Anna Machała - Developer
+
 Krystian Franus - Developer
+
 Aleksander Giera - Developer
+
 Alicja Frankowicz - Developer
+
 Ernest Jęczmionek - Developer
+
 Maciej Oruba - Developer
+
 Piotr Gołąb - Developer
+
 Weronika Węglińska - Developer
 
 # Komponenty
