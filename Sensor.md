@@ -17,3 +17,10 @@ Po pobraniu programu można uruchomić dowolny z 2 plików w konsoli wraz z opcj
 `python3 sensor_cpu.py -h`
 
 ![Sensor help](https://github.com/is5pz3/is5pz3/blob/documentation/doc_img/sensor_help.png)
+
+### Parametry
+**_--name_** - jest to nazwa sensora.
+
+**_--address_** - jest to adres komponentu monitora, pod który sensor będzie publikował dane pomiarowe.
+
+**_--interval_** - jest to interwał przesyłania nowych danych mierzony w sekundach.
