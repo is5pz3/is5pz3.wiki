@@ -20,6 +20,8 @@ Monitor jest odpowiedzialny za odebranie pomiarów od danych sensorów, ich grom
 
 Klient webowy prezentuje interfejs w którym użytkownik końcowy może wyświetlać informacje uzyskane z sensorów.
 
+(Komponenty API Gateway, Mikroserwis uwierzytelniający oraz Klien automatyczny zrealizowane zostaną na kolejny kamień milowy)
+
 # Zespół
 Zespół biorący udział w projekcie:
 
