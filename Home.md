@@ -9,7 +9,27 @@ System monitorowania rozporoszonych zasobów komputerowych (np. obciązenia CPU,
 
 ## Architektura System
 Finalna architektura systemu ma poniższy wygląd
+
 ![Architektura Systemu](https://github.com/is5pz3/is5pz3/blob/documentation/doc_img/system_architecture.png)
+
+# Zespół
+Zespół biorący udział w projekcie:
+
+Szymon Słonina - Team Leader
+Maciej Marzęta - Tech Leader
+Anna Machała - Developer
+Krystian Franus - Developer
+Aleksander Giera - Developer
+Alicja Frankowicz - Developer
+Ernest Jęczmionek - Developer
+Maciej Oruba - Developer
+Piotr Gołąb - Developer
+Weronika Węglińska - Developer
+
+# Komponenty
+Strony poszczególnych komponentów wraz z ich opisem oraz dokumentacją:
+
+**Klient webowy** --> 
 
 
 
