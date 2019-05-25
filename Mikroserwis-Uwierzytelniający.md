@@ -47,7 +47,8 @@ Content-Type: application/json
 ```
 {
     "login": "login",
-    "token": "token"
+    "token": "token",
+    "valid_through": "data_i_godzina"
 }
 ```
 
@@ -79,6 +80,7 @@ Content-Type: application/json
 ```
 {
     "login": "login",
-    "token": "token"
+    "token": "token",
+    "valid_through": "data_i_godzina"
 }
 ```
