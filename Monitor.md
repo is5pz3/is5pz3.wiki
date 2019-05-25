@@ -15,6 +15,7 @@ Komponent udostępnia następujące endpointy:
 * [GET /hosts?hostName={host_name_substring}](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-hostshostnamehost_name_substring)
 * [GET /measurements](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-measurements)
 * [GET /measurements/{sensor_id}](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-measurementssensor_id)
+* [POST /measurements]
 
 ## POST /hosts
 Używany przez Sensor do rejestrowania swojej obecności, oraz rodzajów pomiarów
@@ -198,4 +199,38 @@ Content-Type: application/json
         "value": 10
     }
 ]
+```
+
+## POST /measurements
+Używany przez klienta webowego do stworzenia nowego pomiaru złożonego. Pomiar ten będzie agregacją przez obliczanie średniej ruchomej dla obciążenia CPU lub RAM.
+
+### URL
+`https://monitor-prodd.herokuapp.com/measurements`
+
+### Informacje
+* Format odpowiedzi : JSON
+
+### Parametry
+* sensor_id - **OBOWIĄZKOWY** parametr, który przypisuje parametr do danego sensora, np. "sensor_1"
+* time_window - **OBOWIĄZKOWY** parametr, okno czasowe w minutach na przestrzeni którego obliczana jest średnia pomiarów, np. 5
+* calculation_frequency - **OBOWIĄZKOWY** parametr, częstotliwość obliczania średniej w minutach dla pomiaru złożonego, np. 1
+
+### Przykładowy request
+```
+POST /measurements HTTP/1.1
+Host: monitor-prodd.herokuapp.com
+Content-Type: application/json
+
+{
+    "sensor_id": "sensor_1",
+    "time_window": 5,
+    "calculation_frequency": 1
+}
+```
+
+### Przykładowy response
+```
+{
+    "complex_measurement_id": 123
+}
 ```
