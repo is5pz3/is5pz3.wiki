@@ -222,6 +222,8 @@ Używany przez klienta webowego do stworzenia nowego pomiaru złożonego. Pomiar
 
 Przykład: "średnie obciążenie CPU z ostatnich 5 minut obliczane co minute (ruchome okno czasowe - 5 minut, częstotliwość odświeżania - 1 minuta).
 
+Tylko osoba zalogowana może tworzyć pomiary złożone.
+
 ### URL
 `https://monitor-prodd.herokuapp.com/measurements`
 
@@ -232,10 +234,12 @@ Przykład: "średnie obciążenie CPU z ostatnich 5 minut obliczane co minute (r
 * sensor_id - **OBOWIĄZKOWY** parametr, który przypisuje parametr do danego sensora, np. "sensor_1"
 * time_window - **OBOWIĄZKOWY** parametr, okno czasowe w minutach na przestrzeni którego obliczana jest średnia pomiarów, np. 5
 * calculation_frequency - **OBOWIĄZKOWY** parametr, częstotliwość obliczania średniej w minutach dla pomiaru złożonego, np. 1
+* token - **OBOWIĄZKOWY** parametr, token uwierzytelniający użytkownika
 
 ### Statusy HTTP
 * 201 - status używany, gdy operacja tworzenia pomiaru złożonego przebiegła pomyślnie
 * 400 - status używany, gdy operacja tworzenia pomiaru złożonego się nie udała
+* 401 - status używany, gdy osoba nieautoryzowana próbuje użyć endpointu
 
 ### Przykładowy request
 ```
@@ -246,7 +250,8 @@ Content-Type: application/json
 {
     "sensor_id": "sensor_1",
     "time_window": 5,
-    "calculation_frequency": 1
+    "calculation_frequency": 1,
+    "token": "dfdfsdf333"
 }
 ```
 
@@ -260,6 +265,8 @@ Content-Type: application/json
 ## DELETE /measurements/{sensor_id}
 Używany przez klienta webowego do usunięcia pomiaru złożonego zapoczątkowanego na danym {sensor_id}.
 
+Tylko osoba która stworzyła dany pomiar złożony może go usunąć.
+
 ### URL
 `https://monitor-prodd.herokuapp.com/measurements/sensor_1`
 
@@ -272,12 +279,17 @@ Używany przez klienta webowego do usunięcia pomiaru złożonego zapoczątkowan
 ### Statusy HTTP
 * 201 - status używany, gdy operacja usunięcia pomiaru złożonego się udała
 * 404 - status używany, gdy operacja usunięcia pomiaru złożonego się nie udała (nieautoryzowane usunięcie lub błąd)
+* 401 - status używany, gdy użytkonik nieautoryzowany próbuje usunąć pomiar lub pomiar nie jest jego.
 
 ### Przykładowy request
 ```
 DELETE /measurements/sensor_1 HTTP/1.1
 Host: monitor-prodd.herokuapp.com
 Content-Type: application/json
+
+{
+  "token": "asdfsdfse3"
+}
 ```
 
 ### Przykładowy response
