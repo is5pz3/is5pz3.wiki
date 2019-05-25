@@ -84,3 +84,33 @@ Content-Type: application/json
     "valid_through": "data_i_godzina"
 }
 ```
+
+## GET /users?token={auth_token}
+Używany do pobierania loginu użytkonika na podstawie tokenu autoryzacyjnego.
+
+### URL
+
+### Informacje
+* Format odpowiedzi : JSON
+
+### Kody Odpowiedzi HTTP
+* 200 - kod zwracany po pomyślnym przetworzeniu żądania
+* 404 - kod błędu zwracany jeśli token nie pasuje do żadnego loginu
+ 
+### Parametry
+* token - **OBOWIĄZKOWY** parametr, token autoryzacyjny do zwrócenia loginu.
+
+### Przykładowy request
+```
+GET /hosts?token="asdfsdf" HTTP/1.1
+Content-Type: application/json
+```
+
+### Przykładowy response
+```
+{
+    "login": "login",
+    "token": "token",
+    "valid_through": "data_i_godzina"
+}
+```
