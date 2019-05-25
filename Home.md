@@ -20,8 +20,6 @@ Monitor jest odpowiedzialny za odebranie pomiarów od danych sensorów, ich grom
 
 Klient webowy prezentuje interfejs w którym użytkownik końcowy może wyświetlać informacje uzyskane z sensorów.
 
-(Komponenty API Gateway, Mikroserwis uwierzytelniający oraz Klien automatyczny zrealizowane zostaną na kolejny kamień milowy)
-
 # Zespół
 Zespół biorący udział w projekcie:
 
@@ -53,6 +51,8 @@ Strony poszczególnych komponentów wraz z ich opisem oraz dokumentacją:
 **Monitor** :arrow_right: [Monitor](https://github.com/is5pz3/is5pz3/wiki/Monitor)
 
 **Sensor** :arrow_right: [Sensor](https://github.com/is5pz3/is5pz3/wiki/Sensor)
+
+**Mikroserwis Uwierzytelniający** :arrow_right: [Mikroserwis Uwierzytelniający](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniaj%C4%85cy)
 
 
 
