@@ -204,6 +204,10 @@ Content-Type: application/json
 ## POST /measurements
 Używany przez klienta webowego do stworzenia nowego pomiaru złożonego. Pomiar ten będzie agregacją przez obliczanie średniej ruchomej dla obciążenia CPU lub RAM.
 
+Przykład: "średnie obciążenie CPU z ostatnich 5 minut obliczane co minute (ruchome okno czasowe - 5 minut, częstotliwość odświeżania - 1 minuta).
+
+
+
 ### URL
 `https://monitor-prodd.herokuapp.com/measurements`
 
