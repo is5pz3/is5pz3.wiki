@@ -221,8 +221,6 @@ Używany przez klienta webowego do stworzenia nowego pomiaru złożonego. Pomiar
 
 Przykład: "średnie obciążenie CPU z ostatnich 5 minut obliczane co minute (ruchome okno czasowe - 5 minut, częstotliwość odświeżania - 1 minuta).
 
-
-
 ### URL
 `https://monitor-prodd.herokuapp.com/measurements`
 
@@ -249,6 +247,36 @@ Content-Type: application/json
     "time_window": 5,
     "calculation_frequency": 1
 }
+```
+
+### Przykładowy response
+```
+{
+    "complex_measurement_id": 123
+}
+```
+
+## DELETE /measurements/{sensor_id}
+Używany przez klienta webowego do usunięcia pomiaru złożonego zapoczątkowanego na danym {sensor_id}.
+
+### URL
+`https://monitor-prodd.herokuapp.com/measurements/sensor_1`
+
+### Informacje
+* Format odpowiedzi : JSON
+
+### Parametry
+* sensor_id - **OBOWIĄZKOWY** parametr, id sensora z którego zamierzamy usunąć pomiar złożony.
+
+### Statusy HTTP
+* 201 - status używany, gdy operacja usunięcia pomiaru złożonego się udała
+* 404 - status używany, gdy operacja usunięcia pomiaru złożonego się nie udała (nieautoryzowane usunięcie lub błąd)
+
+### Przykładowy request
+```
+DELETE /measurements/sensor_1 HTTP/1.1
+Host: monitor-prodd.herokuapp.com
+Content-Type: application/json
 ```
 
 ### Przykładowy response
