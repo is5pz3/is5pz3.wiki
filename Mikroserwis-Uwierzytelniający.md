@@ -10,6 +10,7 @@ Docelowo komponent dostępny jest na platformie Heroku pod adresem
 
 # API
 Komponent udostępnia następujące endpointy:
+* [POST /users](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniaj%C4%85cy#post-users)
 
 ## POST /users
 Używany przez Mikroserwis Uwierzytelniający do utworzenia nowego użytkownika.
