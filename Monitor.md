@@ -16,6 +16,7 @@ Komponent udostępnia następujące endpointy:
 * [GET /measurements](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-measurements)
 * [GET /measurements/{sensor_id}](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-measurementssensor_id)
 * [POST /measurements](https://github.com/is5pz3/is5pz3/wiki/Monitor#post-measurements)
+* [DELETE /measurements/{sensor_id}(https://github.com/is5pz3/is5pz3/wiki/Monitor#delete-measurementssensor_id)
 
 ## POST /hosts
 Używany przez Sensor do rejestrowania swojej obecności, oraz rodzajów pomiarów
