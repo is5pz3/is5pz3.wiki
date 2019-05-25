@@ -173,7 +173,11 @@ Content-Type: application/json
 ```
 
 ## GET /measurements/{sensor_id}
-Używany przez klienta webowego do pobrania listy pomiarów dla danego sensora (strumienia pomiarowego)
+Używany przez klienta webowego do pobrania listy pomiarów dla danego sensora (strumienia pomiarowego).
+
+Pomiary zwracane mogą być postaci zwykłej, lub pomiarów złożonych. Jeżeli mamy do czynienia z pomiarem złożonym do zwrotki dodawany jest element pomiaru złożonego.
+
+Zwracane jest  maksymalnie 10 pomiarów prostych, oraz jeżeli są pomiary złożone na danym sensorze to maksymalnie 10 pomiarów złożonych.
 
 ### URL
 `https://monitor-prodd.herokuapp.com/measurements/sensor_00021`
@@ -193,12 +197,23 @@ Content-Type: application/json
 
 ### Przykładowy response
 ```
-[
-    {
-        "timestamp": 1556888808,
-        "value": 10
-    }
-]
+{
+    "measurements": [
+        {
+            "timestamp": 1556888808,
+            "value": 10
+        }
+    ],
+    "complex_measurements":{
+        "complex_measurement_id": 123,
+        "measurements":[
+            {
+                "timestamp": 1323123,
+                "value": 10
+            }
+         ]
+    }   
+}
 ```
 
 ## POST /measurements
