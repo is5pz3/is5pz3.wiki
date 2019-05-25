@@ -215,6 +215,10 @@ Używany przez klienta webowego do stworzenia nowego pomiaru złożonego. Pomiar
 * time_window - **OBOWIĄZKOWY** parametr, okno czasowe w minutach na przestrzeni którego obliczana jest średnia pomiarów, np. 5
 * calculation_frequency - **OBOWIĄZKOWY** parametr, częstotliwość obliczania średniej w minutach dla pomiaru złożonego, np. 1
 
+### Statusy HTTP
+* 201 - status używany, gdy operacja tworzenia pomiaru złożonego przebiegła pomyślnie
+* 400 - status używany, gdy operacja tworzenia pomiaru złożonego się nie udała
+
 ### Przykładowy request
 ```
 POST /measurements HTTP/1.1
