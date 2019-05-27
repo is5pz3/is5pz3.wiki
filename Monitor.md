@@ -173,12 +173,16 @@ Content-Type: application/json
 ]
 ```
 
-## GET /measurements/{sensor_id}
+## GET /measurements/{sensor_id}?data_count={count}&since={since}&to={to}
 Używany przez klienta webowego do pobrania listy pomiarów dla danego sensora (strumienia pomiarowego).
 
 Pomiary zwracane mogą być postaci zwykłej, lub pomiarów złożonych. Jeżeli mamy do czynienia z pomiarem złożonym do zwrotki dodawany jest element pomiaru złożonego.
 
-Zwracane jest  maksymalnie 10 pomiarów prostych, oraz jeżeli są pomiary złożone na danym sensorze to maksymalnie 10 pomiarów złożonych.
+Zwracana jest liczba {count} pomiarów zwykłych oraz złożonych (jeżeli są).
+Gdy atrybut count nie jest uzupełniony - domyślna wartość to 10.
+
+Oprócz tego jest możliwość wybrania zakresu dat. {since} to timestamp od kiedy chcemy pokazywać pomiary, natomiast {to} jest atrybutem do kiedy chcemy pokazywać pomiary.
+Jeżeli atrybuty since lub to są uzupełnione nie liczy się atrybut data_count. Zwracana jest ilość odpowiadająca przedziałowi.
 
 ### URL
 `https://monitor-prodd.herokuapp.com/measurements/sensor_00021`
@@ -188,6 +192,9 @@ Zwracane jest  maksymalnie 10 pomiarów prostych, oraz jeżeli są pomiary zło�
 
 ### Parametry
 * sensor_id - **OBOWIĄZKOWY** parametr, id sensora dla którego zwracamy pomiary, np. "sensor_00021"
+* data_count - **NIEOBOWIĄZKOWY** parametr, liczba pokazywanych danych (kiedy nie mamy do czynienia z atrybutami since oraz to. Domyślnie jest to 10 (gdy wartość nie wypełniona).
+* since - **NIEOBOWIĄZKOWY** parametr - timestamp daty od której mają być wyświetlane dane.
+* to - **NIEOBOWIĄZKOWY** parametr - timestamp daty do której mają być wyświetlane dane.
 
 ### Przykładowy request
 ```
