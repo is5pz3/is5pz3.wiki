@@ -54,6 +54,8 @@ Strony poszczególnych komponentów wraz z ich opisem oraz dokumentacją:
 
 **Mikroserwis Uwierzytelniający** :arrow_right: [Mikroserwis Uwierzytelniający](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniaj%C4%85cy)
 
+**Klient Automatyczny** :arrow_right: [Klient Automatyczny](https://github.com/is5pz3/is5pz3/wiki/Klient-Automatyczny)
+
 
 
 
