@@ -14,7 +14,7 @@ Komponent udostępnia następujące endpointy:
 * [POST /hosts/{sensor_id}](https://github.com/is5pz3/is5pz3/wiki/Monitor#post-hostssensor_id)
 * [GET /hosts?hostName={host_name_substring}](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-hostshostnamehost_name_substring)
 * [GET /measurements](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-measurements)
-* [GET /measurements/{sensor_id}](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-measurementssensor_id)
+* [GET /measurements/{sensor_id}?data_count={count}&since={since}&to={to}](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-measurementssensor_iddata_countcountsincesincetoto)
 * [POST /measurements](https://github.com/is5pz3/is5pz3/wiki/Monitor#post-measurements)
 * [DELETE /measurements/{sensor_id}](https://github.com/is5pz3/is5pz3/wiki/Monitor#delete-measurementssensor_id)
 
