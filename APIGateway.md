@@ -8,7 +8,7 @@ Czyli APIGateway pozwala agregować wszystkie monitory co umożliwia zapytania k
 
 ## Opis
 
-Do ustalenia z [mMarzeta](https://github.com/mMarzeta)- prawdopodobnie Java Spring.
+prawdopodobnie Java Spring.
 
 ## Uruchomienie
 
@@ -25,7 +25,7 @@ Komponent udostępnia następujące endpointy:
 * [POST /measurements](https://github.com/is5pz3/is5pz3/wiki/Monitor#post-measurements)
 * [DELETE /measurements/{sensor_id}](https://github.com/is5pz3/is5pz3/wiki/Monitor#delete-measurementssensor_id)
 
-Ważne - wszystkie endpointy powinny wymagać w headerze tokenu uwierzytelniającego który pochodzi od [Mikroserwis Uwierzytelniający](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniający) i sprawdzać czy użytkownik jest autoryzowany do wykonania akcji (np. usunięcie pomiaru złożonego).
+Ważne - wszystkie endpointy powinny wymagać tokenu uwierzytelniającego który pochodzi od [Mikroserwis Uwierzytelniający](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniający) i sprawdzać czy użytkownik jest autoryzowany do wykonania akcji (np. usunięcie pomiaru złożonego).
 
 
 ## POST /hosts
