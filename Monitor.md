@@ -7,8 +7,8 @@ Komponent został wykonany w języku Java przy użyciu stosu technologicznego Ja
 
 ## Uruchomienie
 Docelowo komponent dostępny jest na platformie Heroku pod adresem https://monitor-prodd.herokuapp.com/.
-Monitor 2:
-https://monitor2-prodd.herokuapp.com/.
+
+Monitor 2: https://monitor2-prodd.herokuapp.com/.
 
 # API
 Komponent udostępnia następujące endpointy:
