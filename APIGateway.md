@@ -17,8 +17,6 @@ Docelowo komponent dostępny jest na platformie Heroku pod adresem https://api-g
 # API
 
 Komponent udostępnia następujące endpointy:
-* [POST /hosts](https://github.com/is5pz3/is5pz3/wiki/Monitor#post-hosts)
-* [POST /hosts/{sensor_id}](https://github.com/is5pz3/is5pz3/wiki/Monitor#post-hostssensor_id)
 * [GET /hosts?hostName={host_name_substring}](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-hostshostnamehost_name_substring)
 * [GET /measurements](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-measurements)
 * [GET /measurements/{sensor_id}?data_count={count}&since={since}&to={to}](https://github.com/is5pz3/is5pz3/wiki/Monitor#get-measurementssensor_iddata_countcountsincesincetoto)
@@ -27,82 +25,6 @@ Komponent udostępnia następujące endpointy:
 
 Ważne - wszystkie endpointy powinny wymagać tokenu uwierzytelniającego który pochodzi od [Mikroserwis Uwierzytelniający](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniający) i sprawdzać czy użytkownik jest autoryzowany do wykonania akcji (np. usunięcie pomiaru złożonego).
 
-
-## POST /hosts
-Używany przez Sensor do rejestrowania swojej obecności, oraz rodzajów pomiarów
-
-### URL
-`https://monitor-manager-prod.herokuapp.com/hosts`
-
-### Informacje
-* Format odpowiedzi : JSON
-
-### Parametry
-* sensor_id - **OBOWIĄZKOWY** parametr, id sensora, np. "sensor1"
-* host_name - **OBOWIĄZKOWY** parametr, nazwa hosta, np. "prometeusz"
-* platform - **OBOWIĄZKOWY** parametr, platforma z której wysyłany jest request, np. "Windows10"
-* metric - **OBOWIĄZKOWY** parametr, mierzona metryka, np. "CpuUsage"
-* unit - **OBOWIĄZKOWY** parametr, jednostka w której podawane są pomiary, np. "%"
-
-### Przykładowy request
-```
-POST /hosts HTTP/1.1
-Host: monitor-prodd.herokuapp.com
-Content-Type: application/json
-
-{
-  "sensor_id": "sensor_00021",
-  "host_name": "prometeusz",
-  "platform": "Windows_10",
-  "metric": "RamUsage",
-  "unit": "%"
-}
-```
-
-### Przykładowy response
-```
-{
-    "id": "2c919cf26a98181b016a98ad25dd0001",
-    "platform": "Windows_10",
-    "metric": "RamUsage",
-    "unit": "%",
-    "sensor_id": "sensor_00021",
-    "host_name": "prometeusz"
-}
-```
-
-## POST /hosts/{sensor_id}
-Używany przez sensor do publikowania pomiarów.
-
-### URL
-`https://monitor-manager-prod.herokuapp.com/hosts/asdf`
-
-### Informacje
-* Format odpowiedzi : JSON
-
-### Parametry
-* timestamp - **OBOWIĄZKOWY** parametr, znacznik czasowy pomiaru, np. "1556888808"
-* value - **OBOWIĄZKOWY** parametr, wartość pomiaru, np. "10.0"
-
-### Przykładowy request
-```
-POST /hosts/sensor_00021 HTTP/1.1
-Host: monitor-prodd.herokuapp.com
-Content-Type: application/json
-
-{
-    "timestamp": 1556888808,
-    "value": 10.00
-}
-```
-
-### Przykładowy response
-```
-{
-    "timestamp": 1556888808,
-    "value": 10.00
-}
-```
 
 ## GET /hosts?hostName={host_name_substring}
 Używany przez klienta webowego do pobrania hostów które w nazwie mają podany _host_name_substring_
