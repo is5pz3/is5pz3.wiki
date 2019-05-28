@@ -8,7 +8,7 @@ Czyli APIGateway pozwala agregować wszystkie monitory co umożliwia zapytania k
 
 ## Opis
 
-Technologia Java Spring.
+Do ustalenia z [mMarzeta](https://github.com/mMarzeta)- prawdopodobnie Java Spring.
 
 ## Uruchomienie
 
