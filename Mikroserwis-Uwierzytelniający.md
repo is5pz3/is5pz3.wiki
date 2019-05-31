@@ -14,7 +14,7 @@ Komponent udostępnia następujące endpointy:
 * [GET /users/{login}](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniaj%C4%85cy#get-userslogin)
 * [GET /users?token={auth_token}](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniaj%C4%85cy#get-userstokenauth_token)
 
-## POST /users
+## POST /users/register
 Używany przez Mikroserwis Uwierzytelniający do utworzenia nowego użytkownika.
 
 Jeżeli utworzenie przebiega pomyślnie, zwracamy od razu token, który użytkownik może używać do autoryzacji siebie.
@@ -53,7 +53,7 @@ Content-Type: application/json
 }
 ```
 
-## GET /users/{login}
+## POST /users/login
 Używany przez Mikroserwis Uwierzytelniający do autentykacji użytkownika. W headerze podajemy hasło (headery nie logowane). Zwracany jest JWT.
 
 ### URL
@@ -86,7 +86,7 @@ Content-Type: application/json
 }
 ```
 
-## GET /users?token={auth_token}
+## GET /users/auth?authToken={authToken}
 Używany do pobierania loginu użytkonika na podstawie tokenu autoryzacyjnego.
 
 ### URL
