@@ -7,6 +7,9 @@ Komponent został wykonany w języku Python. Kod usługi dostępny jest [tutaj](
 
 ## Uruchomienie
 Docelowo komponent dostępny jest na platformie Heroku pod adresem 
+Program uruchamiany jest jako skrypt app.py. Jako parametry linii poleceń należy podać częstotliwość uruchamiania skryptu i kolejne adresy monitorów.
+Przykładowa komenda:
+`python app.py 3 https://monitor-prodd.herokuapp.com https://monitor2-prodd.herokuapp.com`
 
 ## Działanie
 Komponent w okresach zdefiniowanych jako zmienna projektowa wysyła zapytania do monitorów, których listę również można podać jako zmienne projektowe.
