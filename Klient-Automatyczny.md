@@ -10,10 +10,16 @@ Docelowo komponent dostępny jest na platformie Heroku pod adresem
 Program uruchamiany jest jako skrypt app.py. Jako parametry linii poleceń należy podać częstotliwość uruchamiania skryptu i kolejne adresy monitorów.
 Przykładowa komenda:
 
-`python app.py 3 https://monitor-prodd.herokuapp.com https://monitor2-prodd.herokuapp.com`
+`python app.py 300 https://monitor-prodd.herokuapp.com https://monitor2-prodd.herokuapp.com`
+
+Uruchomiona w ten sposób aplikacja będzie co 5 minut listować ranking dla każdej metryki na dwóch podanych monitorach.
 
 ## Działanie
-Komponent w okresach zdefiniowanych jako zmienna projektowa wysyła zapytania do monitorów, których listę również można podać jako zmienne projektowe.
-W zapytaniach pobiera aktualne hosty które ma monitor, oraz przylegające do nich sensory.
-Następnie na podstawie sensorów pobiera dane o ich obciążeniach.
-Na końcu hierarchizuje je i wyświetla w formie logów do konsoli.
+Komponent w okresach zdefiniowanych jako zmienna projektowa wysyła zapytania do monitorów, których listę również można podać jako zmienne projektowe. Do programu przekazywane są one jako argumenty linii poleceń.
+
+W zapytaniach pobiera aktualne hosty które ma monitor, oraz przylegające do nich sensory. Następnie na podstawie sensorów pobiera dane o ich obciążeniach.
+
+Na podstawie tego, czy dla danego sensora istnieją pomiary z ostatniego okresu (domyślnie 120 sekund) określane jest, czy dany sensor jest w dalszym ciągu aktywny. Na podstawie otrzymanej w ten sposób listy aktywnych hostów i analogicznej listy z poprzedniej iteracji programu tworzone jest porównanie aktywności i określenie które hosty zaczęły być mierzone, a które przestały.
+Jeżeli sensor posiada pomiar z ostatniego okresu, to do rankingu zostanie dodany rekord z nazwą hosta, sensora i platformy oraz wartością pomiaru i jego jednostką.
+
+Ostatecznie w każdej iteracji działania programu zostanie wypisane 10 rekordow rankingu hostów o najwyzszej wartosci pomiaru dla kazdego monitora oraz metryki dla sensorów na tym monitorze.
