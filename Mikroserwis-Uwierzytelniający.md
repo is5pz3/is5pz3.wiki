@@ -3,7 +3,7 @@ Komponent ten udostępnia usługę logowania, dzięki której użytkownik może 
 
 # Realizacja
 ## Opis
-Komponent został wykonany w języku Java przy użyciu stosu technologicznego Java Spring. Kod usługi dostępny jest [tutaj](https://github.com/is5pz3/auth)
+Komponent został wykonany w języku Java przy użyciu stosu technologicznego Java Spring. Kod usługi dostępny jest [tutaj](https://github.com/is5pz3/auth).
 
 ## Uruchomienie
 Docelowo komponent dostępny jest na platformie Heroku pod adresem https://auth-prodd.herokuapp.com.
