@@ -7,12 +7,16 @@ Komponent został wykonany w języku Python. Kod usługi dostępny jest [tutaj](
 
 ## Uruchomienie
 Docelowo komponent dostępny jest na platformie Heroku pod adresem https://automatic-client-prod.herokuapp.com.
-Program uruchamiany jest jako skrypt app.py. Jako parametry linii poleceń należy podać częstotliwość uruchamiania skryptu i kolejne adresy monitorów.
+Program uruchamiany jest jako skrypt app.py. Jako parametry linii poleceń należy podać:
+1. częstotliwość uruchamiania skryptu
+2. czas od ostatniego pomiaru, w którym uznajemy, że sensor jest wciąż aktywny
+3. kolejne adresy monitorów
+
 Przykładowa komenda:
 
-`python app.py 300 https://monitor-prodd.herokuapp.com https://monitor2-prodd.herokuapp.com`
+`python app.py 300 120 https://monitor-prodd.herokuapp.com https://monitor2-prodd.herokuapp.com`
 
-Uruchomiona w ten sposób aplikacja będzie co 5 minut listować ranking dla każdej metryki na dwóch podanych monitorach.
+Uruchomiona w ten sposób aplikacja będzie co 5 minut listować ranking dla każdej metryki na dwóch podanych monitorach. Za aktywne sensory uzna te, które posiadają pomiary w czasie ostatnich 2 minut.
 
 ## Działanie
 Komponent w okresach zdefiniowanych jako zmienna projektowa wysyła zapytania do monitorów, których listę również można podać jako zmienne projektowe. Do programu przekazywane są one jako argumenty linii poleceń.
