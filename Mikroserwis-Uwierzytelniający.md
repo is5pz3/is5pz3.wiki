@@ -6,7 +6,7 @@ Komponent ten udostępnia usługę logowania, dzięki której użytkownik może 
 Komponent został wykonany w języku Java przy użyciu stosu technologicznego Java Spring. Kod usługi dostępny jest
 
 ## Uruchomienie
-Docelowo komponent dostępny jest na platformie Heroku pod adresem
+Docelowo komponent dostępny jest na platformie Heroku pod adresem https://auth-prodd.herokuapp.com.
 
 # API
 Komponent udostępnia następujące endpointy:
