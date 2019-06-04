@@ -10,7 +10,7 @@ Docelowo komponent dostępny jest na platformie Heroku pod adresem https://auth-
 
 # API
 Komponent udostępnia następujące endpointy:
-* [POST /users](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniaj%C4%85cy#post-users)
+* [POST /users/register](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniaj%C4%85cy#post-usersregister)
 * [GET /users/{login}](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniaj%C4%85cy#get-userslogin)
 * [GET /users?token={auth_token}](https://github.com/is5pz3/is5pz3/wiki/Mikroserwis-Uwierzytelniaj%C4%85cy#get-userstokenauth_token)
 
