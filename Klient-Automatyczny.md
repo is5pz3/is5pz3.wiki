@@ -6,7 +6,7 @@ Komponent Klienta Automatycznego to program automatycznie przeszukujący monitor
 Komponent został wykonany w języku Python. Kod usługi dostępny jest [tutaj](https://github.com/is5pz3/automatic-client).
 
 ## Uruchomienie
-Docelowo komponent dostępny jest na platformie Heroku pod adresem https://automatic-client-prod.herokuapp.com
+Docelowo komponent dostępny jest na platformie Heroku pod adresem https://automatic-client-prod.herokuapp.com.
 Program uruchamiany jest jako skrypt app.py. Jako parametry linii poleceń należy podać częstotliwość uruchamiania skryptu i kolejne adresy monitorów.
 Przykładowa komenda:
 
