@@ -6,7 +6,7 @@ Komponent Monitor jest usługą, która agreguje dane od sensorów oraz udostęp
 Komponent został wykonany w języku Java przy użyciu stosu technologicznego Java Spring. Kod usługi dostępny jest [tutaj](https://github.com/is5pz3/monitor).
 
 ## Uruchomienie
-Docelowo komponent dostępny jest na platformie Heroku pod adresem https://monitor-prodd.herokuapp.com/.
+Docelowo komponent dostępny jest na platformie Heroku pod adresem https://monitor-prod.herokuapp.com/.
 
 Monitor nr 2: https://monitor2-prodd.herokuapp.com/.
 
